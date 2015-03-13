@@ -102,7 +102,7 @@ void arima_predict(arima_object obj, double *inp, int L, double *xpred, double *
 
 ## Example
 
-| **[Latest Version Of Code Here](https://code.google.com/p/ctsa/source/browse/test/arimatest.c)** |
+| **[Latest Version Of Code Here](https://github.com/rafat/ctsa/blob/master/test/arimatest.c)** |
 |:-------------------------------------------------------------------------------------------------|
 
 ```
