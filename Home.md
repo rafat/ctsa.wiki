@@ -10,10 +10,10 @@ git clone https://github.com/rafat/ctsa
 ```
 
 
-|**[Usage](https://code.google.com/p/ctsa/wiki/Usage)**| How to integrate ctsa in your code|
+|**[Usage](https://github.com/rafat/ctsa/wiki/Usage)**| How to integrate ctsa in your code|
 |:-----------------------------------------------------|:----------------------------------|
-|**[ARIMA](https://code.google.com/p/ctsa/wiki/arima)**| ARIMA Class + Example             |
-|**[Seasonal ARIMA](https://code.google.com/p/ctsa/wiki/sarima)**| Seasonal ARIMA Class + Example    |
-|**[AR](https://code.google.com/p/ctsa/wiki/ar)**      | AR Class + Example                |
-|**[ACF](https://code.google.com/p/ctsa/wiki/acf)**    | Autocovariance, Autocorrelation and Partial Autocorrelation + Examples|
-|**[References](https://code.google.com/p/ctsa/wiki/References)**| References (List Being Updated)   |
+|**[ARIMA](https://github.com/rafat/ctsa/wiki/ARIMA)**| ARIMA Class + Example             |
+|**[Seasonal ARIMA](https://github.com/rafat/ctsa/wiki/SARIMA)**| Seasonal ARIMA Class + Example    |
+|**[AR](https://github.com/rafat/ctsa/wiki/AR)**      | AR Class + Example                |
+|**[ACF](https://github.com/rafat/ctsa/wiki/ACF)**    | Autocovariance, Autocorrelation and Partial Autocorrelation + Examples|
+|**[References](https://github.com/rafat/ctsa/wiki/References)**| References (List Being Updated)   |
