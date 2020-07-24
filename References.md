@@ -24,6 +24,10 @@ Harvey, A.C. (1990), Forecasting, Structural Time Series Models and the Kalman F
 
 Harvey, A. C. (1993) Time Series Models, 2nd Edition, Harvester Wheatsheaf, sections 3.3 and 4.4.
 
+Hyndman, R. J., & Khandakar, Y. (2008). Automatic time series forecasting: The forecast package for R. Journal of Statistical Software, 27(1), 1–22. [https://doi.org/10.18637/jss.v027.i03](https://doi.org/10.18637/jss.v027.i03)
+
+Hyndman, R. J., & Athanasopoulos. G. Forecasting: Principles and Practice [https://otexts.com/fpp2/](https://otexts.com/fpp2/)
+
 Jones, R.H. (1980), Maximum likelihood fitting of ARMA models to time series with missing observations, Technometrics, 22, 389–395.
 
 Lutkepohl, H. (1993), Introduction to Multiple Time Series Analysis, 2nd Edition, Springer-Verlag, Berlin.
