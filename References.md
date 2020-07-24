@@ -36,7 +36,17 @@ Melard G., Algorithm AS 197: A Fast Algorithm for the Exact Likelihood of Autore
 
 Tunnicliffe–Wilson G (1979) Some efficient computational procedures for high order ARMA models J. Statist. Comput. Simulation 8 301–309
 
-### Algorithm, Source Code and Other References
+### Algorithm, Source Code and Other References 
+
+Forecasting Functions for Time Series and Linear Models ( R Forecast Package by Rob J Hyundman ) [https://www.rdocumentation.org/packages/forecast/versions/8.12](https://www.rdocumentation.org/packages/forecast/versions/8.12)
+
+uroot: Unit Root Tests for Seasonal Time Series in R  ( Authors : Javier López-de-Lacalle [aut], Georgi N. Boshnakov [cre]) [https://cran.r-project.org/web/packages/uroot/index.html](https://cran.r-project.org/web/packages/uroot/index.html)
+
+urca: Unit Root and Cointegration Tests for Time Series Data in R ( Authors: Bernhard Pfaff [aut, cre], Eric Zivot [ctb], Matthieu Stigler [ctb]) [https://cran.r-project.org/web/packages/urca/index.html](https://cran.r-project.org/web/packages/urca/index.html)
+
+pmdarima: ARIMA estimators for Python [https://github.com/alkaline-ml/pmdarima](https://github.com/alkaline-ml/pmdarima)
+
+statsmodels.tsa.statespace.sarimax.SARIMAX [https://thequackdaddy.github.io/statsmodels.github.io/0.9.0/generated/statsmodels.tsa.statespace.sarimax.SARIMAX.html#statsmodels-tsa-statespace-sarimax-sarimax](https://thequackdaddy.github.io/statsmodels.github.io/0.9.0/generated/statsmodels.tsa.statespace.sarimax.SARIMAX.html#statsmodels-tsa-statespace-sarimax-sarimax)
 
 http://www.johndcook.com/blog/2012/07/25/trick-for-computing-log1x/
 
