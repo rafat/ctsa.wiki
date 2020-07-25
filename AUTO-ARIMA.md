@@ -100,3 +100,41 @@ In case r=0 and no exogenous variables are present set xreg field to NULL
 	double bic;
 	double aicc;
 ```
+
+### AUTO ARIMA Method (method)
+
+```
+0 - Conditional Method - Sum Of Squares + Exact Maximum Likelihood Method (Default)
+1 - Exact Maximum Likelihood Method
+2 - Conditional Method - Sum Of Squares
+```
+
+### Optimization Method (optmethod)
+
+```
+
+optmethod accepts values between 0 and 7 where -
+
+Method 0 - Nelder-Mead
+Method 1 - Newton Line Search
+Method 2 - Newton Trust Region - Hook Step
+Method 3 - Newton Trust Region - Double Dog-Leg
+Method 4 - Conjugate Gradient
+Method 5 - BFGS (Default)
+Method 6 - Limited Memory BFGS
+Method 7 - BFGS Using More Thuente Method
+
+```
+
+### Return Values
+
+```
+retval = 0 Input Error
+retval = 1 Probable Success
+retval = 4 Optimization Routine didn't converge
+retval = 7 Exogenous Variables are collinear
+retval = 10 Nonstationary AR part
+retavl = 12 Nonstationary Seasonal AR part
+retval = 15 Optimization Routine Encountered Inf/Nan Values
+
+```
