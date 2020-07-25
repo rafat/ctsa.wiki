@@ -42,7 +42,7 @@ In case r=0 and no exogenous variables are present set xreg field to NULL
 
 ```
 	int N;// length of time series
-	int Nused;//length of time series after differencing, Nused = N - d
+	int Nused;//length of time series after differencing, Nused = N - d -s*D
 	int method;
 	int optmethod;
 	int pmax;// Maximum size of phi
