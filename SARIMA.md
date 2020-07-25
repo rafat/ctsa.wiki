@@ -4,14 +4,14 @@
 
 sarima_object sarima_init(int p, int d, int q,int s,int P,int D,int Q, int N);
 
-// p - Number of Autoregressive coefficients
-// d - Number of times the series needs to be differenced
-// q - Number of Moving Average Coefficients
-// N - Length of Time Series
-// s - Seasonality/Period
-// P - Number of Seasonal Autoregressive coefficients
-// D - Number of times the seasonal series needs to be differenced (s*D)
-// Q - Number of Seasonal Moving Average Coefficients
+p - Number of Autoregressive coefficients
+d - Number of times the series needs to be differenced
+q - Number of Moving Average Coefficients
+N - Length of Time Series
+s - Seasonality/Period
+P - Number of Seasonal Autoregressive coefficients
+D - Number of times the seasonal series needs to be differenced (s*D)
+Q - Number of Seasonal Moving Average Coefficients
 
 
 ```
@@ -22,8 +22,8 @@ sarima_object sarima_init(int p, int d, int q,int s,int P,int D,int Q, int N);
 ```
 sarima_exec(obj, inp);
 
-// obj - Seasonal ARIMA object
-// inp - Input Time series of length N
+obj - Seasonal ARIMA object
+inp - Input Time series of length N
 
 ```
 
