@@ -126,3 +126,9 @@ void sarimax_predict(sarimax_object obj, double *inp, double *xreg, int L,double
  sarimax_free(obj);
 ```
 
+## Examples
+
+| **[ARMA example for a stationary time series with no seasonal components and no exogenous variable.](https://github.com/rafat/ctsa/blob/master/test/sarimaxtest1.c)** |
+|:--------------------------------------------------------------------------------------------------|
+| **[SARIMA example with no exogenous variable.](https://github.com/rafat/ctsa/blob/master/test/sarimaxtest2.c)** |
+| **[ARMA example with exogenous variable.](https://github.com/rafat/ctsa/blob/master/test/sarimaxtest3.c)** |
