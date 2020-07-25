@@ -138,3 +138,28 @@ retavl = 12 Nonstationary Seasonal AR part
 retval = 15 Optimization Routine Encountered Inf/Nan Values
 
 ```
+
+### Functions associated with Auto ARIMA method
+
+```
+
+void auto_arima_setMethod(auto_arima_object obj, int value); // Sets ARIMA method. value accepts 0,1 and 2
+
+void auto_arima_setOptMethod(auto_arima_object obj, int value); // Sets Optimization method. Value accepts 0,1,2,3,4,5,6 and 7
+
+void auto_arima_summary(auto_arima_object obj); // Prints Auto ARIMA results and summary.
+
+void auto_arima_setStepwise(auto_arima_object obj, int stepwise);// stepwise: 1 for stepwise search. 0 for full grid search.
+
+void auto_arima_setApproximation(auto_arima_object obj, int approximation);// approximation: 1 . Use faster but approximate CSS method. 0 for slower but more accurate Maximum Likelihood Estimation
+
+void auto_arima_predict(auto_arima_object obj, double *inp, double *xreg, int L,double *newxreg, double *xpred,
+ double *amse); // L-step Prediction for time series inp (length N). newxreg is the length r * L matrix of exogenous
+ variables. Set it to NULL if xreg is NULL ( r = 0). Returns length L output xpred and length L mean square error amse vectors
+
+```
+
+### Deallocate Object Obj when the computation is finished
+```
+ void auto_arima_free(auto_arima_object object);
+```
