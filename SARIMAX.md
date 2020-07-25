@@ -16,3 +16,16 @@ N - Length of Time Series
 
 ```
 
+### Execution
+
+```
+void sarimax_exec(sarimax_object obj, double *inp,double *xreg) ;
+
+obj - SARIMAX object
+inp - Input Time series of length N
+xreg - Exogenous Variables of size r*N (row major order)
+
+In case r=0 and no exogenous variables are present set xreg field to NULL
+
+```
+
