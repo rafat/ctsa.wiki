@@ -172,3 +172,10 @@ void auto_arima_predict(auto_arima_object obj, double *inp, double *xreg, int L,
 ```
  void auto_arima_free(auto_arima_object object);
 ```
+
+## Examples
+
+| **[Auto ARIMA example for a stationary time series with no seasonal components and no exogenous variable.](https://github.com/rafat/ctsa/blob/master/test/autoarimatest1.c)** |
+|:--------------------------------------------------------------------------------------------------|
+| **[Seasonal Auto ARIMA example with no exogenous variable.](https://github.com/rafat/ctsa/blob/master/test/autoarimatest2.c)** |
+| **[Auto ARIMA example with exogenous variables.](https://github.com/rafat/ctsa/blob/master/test/autoarimatest3.c)** |
