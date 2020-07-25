@@ -10,9 +10,8 @@ git clone https://github.com/rafat/ctsa
 ```
 
 
-|**[Usage](https://github.com/rafat/ctsa/wiki/Usage)**| How to integrate ctsa in your code|
-|:-----------------------------------------------------|:----------------------------------|
 |**[Auto ARIMA](https://github.com/rafat/ctsa/wiki/AUTO-ARIMA)**| Auto ARIMA Class + Example        |
+|:-----------------------------------------------------|:----------------------------------|
 |**[SARIMAX](https://github.com/rafat/ctsa/wiki/SARIMAX/)**| SARIMAX Class + Example             |
 |**[ARIMA](https://github.com/rafat/ctsa/wiki/ARIMA)**| ARIMA Class + Example             |
 |**[Seasonal ARIMA](https://github.com/rafat/ctsa/wiki/SARIMA)**| Seasonal ARIMA Class + Example    |
