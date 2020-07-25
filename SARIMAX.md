@@ -115,6 +115,8 @@ void sarimax_vcov(sarimax_object obj, double *vcov); // Returns variance-covaria
 
 void sarimax_summary(sarimax_object obj); // Prints Seasonal ARIMA results and summary.
 
-void sarimax_predict(sarimax_object obj, double *inp, double *xreg, int L,double *newxreg, double *xpred, double *amse); // L-step Prediction for time series inp (length N). newxreg is the length r * L matrix of exogenous variables. Set it to NULL if xreg is NULL ( r = 0). Returns length L output xpred and length L mean square error amse vectors
+void sarimax_predict(sarimax_object obj, double *inp, double *xreg, int L,double *newxreg, double *xpred,
+ double *amse); // L-step Prediction for time series inp (length N). newxreg is the length r * L matrix of exogenous
+ variables. Set it to NULL if xreg is NULL ( r = 0). Returns length L output xpred and length L mean square error amse vectors
 
 ```
