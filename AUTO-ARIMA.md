@@ -24,3 +24,79 @@ r - Number of exogenous variables
 
 
 ```
+
+### Execution
+
+```
+void auto_arima_exec(auto_arima_object obj, double *inp,double *xreg);
+
+obj - Auto ARIMA object
+inp - Input Time series of length N
+xreg - Exogenous Variables of size r*N (row major order)
+
+In case r=0 and no exogenous variables are present set xreg field to NULL
+
+```
+
+### Auto ARIMA Object Parameters
+
+```
+	int N;// length of time series
+	int Nused;//length of time series after differencing, Nused = N - d
+	int method;
+	int optmethod;
+	int pmax;// Maximum size of phi
+	int dmax;// Maximum Number of times the series is to be differenced
+	int qmax;// Maximum size of theta
+	int Pmax;//Maximum Size of seasonal phi
+	int Dmax;// Maximum number of times the seasonal series is to be differenced
+	int Qmax;//Maximum size of Seasonal Theta
+	int p;// size of phi
+	int d;// Number of times the series is to be differenced
+	int q;//size of theta
+	int s;// Seasonality/Period
+	int P;//Size of seasonal phi
+	int D;// The number of times the seasonal series is to be differenced
+	int Q;//size of Seasonal Theta
+	int r;// Number of exogenous variables
+	int M; // M = 0 if mean is 0.0 else M = 1
+	int ncoeff;// Total Number of Coefficients to be estimated
+	double *phi;// AR coefficients of size p
+	double *theta;// MA coefficients of size q
+	double *PHI;// Seasonal AR coefficients of size P
+	double *THETA;// Seasonal MA coefficients of size Q
+	double *exog;// Exogenous Variables coefficients of size r
+	double *vcov;// Variance-Covariance Matrix Of length lvcov
+	int lvcov; //length of VCOV
+	double *res;
+	double mean;
+	double var;
+	double loglik;
+	double ic;
+	int retval;
+	int start;
+	int imean;
+	int idrift;
+	int stationary;
+	int seasonal;
+	int Order_max;
+	int p_start;
+	int q_start;
+	int P_start;
+	int Q_start;
+	char information_criteria[10];
+	int stepwise;
+	int num_models;
+	int approximation;
+	int verbose;
+	char test[10];
+	char type[10];
+	char seas[10];
+	double alpha_test;
+	double alpha_seas;
+	double lambda;
+	double sigma2;
+	double aic;
+	double bic;
+	double aicc;
+```
