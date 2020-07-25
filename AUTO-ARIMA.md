@@ -153,6 +153,15 @@ void auto_arima_setStepwise(auto_arima_object obj, int stepwise);// stepwise: 1 
 
 void auto_arima_setApproximation(auto_arima_object obj, int approximation);// approximation: 1 . Use faster but approximate CSS method. 0 for slower but more accurate Maximum Likelihood Estimation
 
+void auto_arima_setStationarityParameters(auto_arima_object obj,const char *test, double alpha, const char *type);// Stationarity Test Parameters
+1. test is one of "kpss" , "df"/"adf" or "pp". "kpss" is default.
+2. alpha accepts values between 0.0 and 0.10. Default is 0.05
+3. type is one of "level" or "trend". default is "level" 
+
+void auto_arima_setSeasonalParameters(auto_arima_object obj,const char *test, double alpha); // Seasonality Test
+1. test is one of "seas" (Rob Hundman's seasonality heuristics test) and "ocsb". "seas" is default.
+2. alpha parameters default value is 0.05. See above.
+
 void auto_arima_predict(auto_arima_object obj, double *inp, double *xreg, int L,double *newxreg, double *xpred,
  double *amse); // L-step Prediction for time series inp (length N). newxreg is the length r * L matrix of exogenous
  variables. Set it to NULL if xreg is NULL ( r = 0). Returns length L output xpred and length L mean square error amse vectors
