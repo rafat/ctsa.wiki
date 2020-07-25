@@ -102,3 +102,19 @@ retavl = 12 Nonstationary Seasonal AR part
 retval = 15 Optimization Routine Encountered Inf/Nan Values
 
 ```
+
+### Functions associated with SARIMAX method
+
+```
+
+void sarimax_setMethod(sarimax_object obj, int value); // Sets ARIMA method. value accepts 0,1 and 2
+
+void sarimax_setOptMethod(sarimax_object obj, int value); // Sets Optimization method. Value accepts 0,1,2,3,4,5,6 and 7
+
+void sarimax_vcov(sarimax_object obj, double *vcov); // Returns variance-covariance matrix vcov
+
+void sarimax_summary(sarimax_object obj); // Prints Seasonal ARIMA results and summary.
+
+void sarimax_predict(sarimax_object obj, double *inp, double *xreg, int L,double *newxreg, double *xpred, double *amse); // L-step Prediction for time series inp (length N). newxreg is the length r * L matrix of exogenous variables. Set it to NULL if xreg is NULL ( r = 0). Returns length L output xpred and length L mean square error amse vectors
+
+```
