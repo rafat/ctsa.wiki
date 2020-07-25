@@ -29,3 +29,38 @@ In case r=0 and no exogenous variables are present set xreg field to NULL
 
 ```
 
+### SARIMAX Object Parameters
+
+```
+
+        int N;// length of time series
+	int Nused;//length of time series after differencing, Nused = N - d - s*D
+	int method;
+	int optmethod;
+	int p;// size of phi
+	int d;// Number of times the series is to be differenced
+	int q;//size of theta
+	int s;// Seasonality/Period
+	int P;//Size of seasonal phi
+	int D;// The number of times the seasonal series is to be differenced
+	int Q;//size of Seasonal Theta
+	int r;// Number of exogenous variables
+	int M; // M = 0 if mean is 0.0 else M = 1
+	int ncoeff;// Total Number of Coefficients to be estimated
+	double *phi;// AR coefficients of size p
+	double *theta;// MA coefficients of size q
+	double *PHI;// Seasonal AR coefficients of size P
+	double *THETA;// Seasonal MA coefficients of size Q
+	double *exog;// Exogenous Variables coefficients of size r
+  	double *vcov;// Variance-Covariance Matrix Of length lvcov
+	int lvcov; //length of VCOV
+	double *res;// Residual vector of size N
+	double mean;// Mean
+	double var;// Variance
+	double loglik;
+	double aic;
+	int retval;
+	int start;
+	int imean;
+
+```
