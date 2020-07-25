@@ -120,3 +120,9 @@ void sarimax_predict(sarimax_object obj, double *inp, double *xreg, int L,double
  variables. Set it to NULL if xreg is NULL ( r = 0). Returns length L output xpred and length L mean square error amse vectors
 
 ```
+
+### Deallocate Object Obj when the computation is finished
+```
+ sarimax_free(obj);
+```
+
