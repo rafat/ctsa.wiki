@@ -38,7 +38,7 @@ Tunnicliffe–Wilson G (1979) Some efficient computational procedures for high o
 
 ### Algorithm, Source Code and Other References 
 
-Forecasting Functions for Time Series and Linear Models ( R Forecast Package by Rob J Hyundman ) [https://www.rdocumentation.org/packages/forecast/versions/8.12](https://www.rdocumentation.org/packages/forecast/versions/8.12)
+Forecasting Functions for Time Series and Linear Models ( R Forecast Package by Rob J Hyndman ) [https://www.rdocumentation.org/packages/forecast/versions/8.12](https://www.rdocumentation.org/packages/forecast/versions/8.12)
 
 uroot: Unit Root Tests for Seasonal Time Series in R  ( Authors : Javier López-de-Lacalle [aut], Georgi N. Boshnakov [cre]) [https://cran.r-project.org/web/packages/uroot/index.html](https://cran.r-project.org/web/packages/uroot/index.html)
 
